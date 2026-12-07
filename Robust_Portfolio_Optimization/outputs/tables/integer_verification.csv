@@ -1,0 +1,14 @@
+test,pass,detail
+Small exhaustive enumeration bracket,True,gap=0
+Integer solver incumbent and bound vs enumeration,True,reference=0.11966370
+Small instance agreement,True,OPTIMAL
+Independent outer approximation vs Gurobi,True,
+Infeasible cardinality rejected,True,
+Nominal exact 4-of-49 bound,True,exact=0.30732713
+Nominal m=4 below QP bound,True,
+Nominal m=6 below QP bound,True,
+Nominal m=8 below QP bound,True,
+Box exact 4-of-49 bound,True,exact=0.25379339
+Box m=4 below QP bound,True,
+Box m=6 below QP bound,True,
+Box m=8 below QP bound,True,

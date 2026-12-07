@@ -1,0 +1,19 @@
+{
+  "backend_requested": "gurobi",
+  "backends_used": [
+    "gurobi"
+  ],
+  "decision_month": "2000-01",
+  "lambda": 2.0,
+  "box_strength": 0.5,
+  "minimum_weight": 0.02,
+  "maximum_weight": 0.25,
+  "cardinality_limits": [
+    4,
+    6,
+    8
+  ],
+  "absolute_gap_target": 2e-05,
+  "all_certified": true,
+  "scope": "single-date exploratory policy experiment"
+}

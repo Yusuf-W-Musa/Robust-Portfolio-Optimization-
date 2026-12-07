@@ -1,0 +1,5 @@
+dataset,period,rows,columns,first_date,last_date,duplicate_dates,chronological,weekend_dates,missing_cells,sentinel_cells,blank_cells,unexpected_nonnumeric,nonfinite
+industries,full history,26338,49,1926-07-01,2026-09-30,0,True,1158,67250,67250,0,0,0
+industries,1980–2025,11595,49,1980-01-02,2025-12-31,0,True,0,0,0,0,0,0
+factors,full history,26338,4,1926-07-01,2026-09-30,0,True,1158,0,0,0,0,0
+factors,1980–2025,11595,4,1980-01-02,2025-12-31,0,True,0,0,0,0,0,0

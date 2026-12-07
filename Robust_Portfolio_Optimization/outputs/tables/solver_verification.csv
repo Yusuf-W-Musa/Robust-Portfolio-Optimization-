@@ -1,0 +1,16 @@
+test,pass,detail
+box zero uncertainty,True,
+box inner LP,True,
+box gradient,True,2.71e-08
+ellipsoid zero uncertainty,True,
+ellipsoid inner minimization,True,Optimization terminated successfully
+ellipsoid gradient,True,3.09e-08
+nominal two-asset grid,True,
+box two-asset grid,True,
+ellipsoid two-asset grid,True,
+box LP limiting case,True,
+10% cap,True,
+infeasible cap rejected,True,
+nominal cross-backend objective,True,
+box cross-backend objective,True,
+ellipsoid cross-backend objective,True,

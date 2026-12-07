@@ -1,0 +1,107 @@
+column,missing,missing_codes,blank,nonnumeric,nonfinite,first_valid,last_valid,dataset,period
+Agric,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Food,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Soda,10420,10420,0,0,0,1963-07-01,2026-09-30,industries,full history
+Beer,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Smoke,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Toys,2,2,0,0,0,1926-07-01,2026-09-30,industries,full history
+Fun,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Books,1,1,0,0,0,1926-07-01,2026-09-30,industries,full history
+Hshld,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Clths,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Hlth,11903,11903,0,0,0,1969-07-01,2026-09-30,industries,full history
+MedEq,1,1,0,0,0,1926-07-01,2026-09-30,industries,full history
+Drugs,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Chems,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Rubbr,1495,1495,0,0,0,1930-07-01,2026-09-30,industries,full history
+Txtls,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+BldMt,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Cnstr,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Steel,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+FabPr,10420,10420,0,0,0,1963-07-01,2026-09-30,industries,full history
+Mach,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+ElcEq,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Autos,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Aero,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Ships,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Guns,10420,10420,0,0,0,1963-07-01,2026-09-30,industries,full history
+Gold,10420,10420,0,0,0,1963-07-01,2026-09-30,industries,full history
+Mines,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Coal,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Oil,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Util,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Telcm,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+PerSv,315,315,0,0,0,1927-07-01,2026-09-30,industries,full history
+BusSv,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Hardw,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Softw,10925,10925,0,0,0,1965-07-01,2026-09-30,industries,full history
+Chips,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+LabEq,1,1,0,0,0,1926-07-01,2026-09-30,industries,full history
+Paper,927,927,0,0,0,1929-07-01,2026-09-30,industries,full history
+Boxes,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Trans,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Whlsl,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Rtail,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Meals,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Banks,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Insur,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+RlEst,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Fin,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Other,0,0,0,0,0,1926-07-01,2026-09-30,industries,full history
+Agric,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Food,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Soda,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Beer,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Smoke,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Toys,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Fun,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Books,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Hshld,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Clths,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Hlth,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+MedEq,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Drugs,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Chems,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Rubbr,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Txtls,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+BldMt,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Cnstr,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Steel,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+FabPr,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Mach,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+ElcEq,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Autos,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Aero,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Ships,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Guns,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Gold,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Mines,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Coal,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Oil,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Util,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Telcm,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+PerSv,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+BusSv,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Hardw,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Softw,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Chips,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+LabEq,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Paper,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Boxes,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Trans,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Whlsl,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Rtail,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Meals,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Banks,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Insur,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+RlEst,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Fin,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Other,0,0,0,0,0,1980-01-02,2025-12-31,industries,1980–2025
+Mkt-RF,0,0,0,0,0,1926-07-01,2026-09-30,factors,full history
+SMB,0,0,0,0,0,1926-07-01,2026-09-30,factors,full history
+HML,0,0,0,0,0,1926-07-01,2026-09-30,factors,full history
+RF,0,0,0,0,0,1926-07-01,2026-09-30,factors,full history
+Mkt-RF,0,0,0,0,0,1980-01-02,2025-12-31,factors,1980–2025
+SMB,0,0,0,0,0,1980-01-02,2025-12-31,factors,1980–2025
+HML,0,0,0,0,0,1980-01-02,2025-12-31,factors,1980–2025
+RF,0,0,0,0,0,1980-01-02,2025-12-31,factors,1980–2025

@@ -1,0 +1,14 @@
+check,passed
+complete NYSE calendar alignment,True
+49 industry columns,True
+4 factor columns,True
+both sources nonempty,True
+all 46 years represented,True
+no duplicate dates,True
+chronological dates,True
+no weekends in study period,True
+no unmatched dates,True
+no missing or invalid numeric cells,True
+industry simple returns >= -100%,True
+market and risk-free simple returns >= -100%,True
+first and last months represented,True

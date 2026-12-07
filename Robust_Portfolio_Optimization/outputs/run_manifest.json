@@ -1,0 +1,42 @@
+{
+  "backend": "gurobi",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "statsmodels": "0.14.6",
+    "threadpoolctl": "3.6.0",
+    "exchange_calendars": "4.13.1",
+    "nbformat": "5.10.4",
+    "gurobipy": "13.0.3"
+  },
+  "risk_aversion": 2.0,
+  "uncertainty": {
+    "box": 0.5,
+    "ellipsoid": 0.5
+  },
+  "test_start": "2000-01",
+  "test_end": "2025-12",
+  "window_years": 5,
+  "information_lag_sessions": 1,
+  "cost_per_L1": 0.001,
+  "raw_manifest": {
+    "industries": {
+      "source_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_daily_CSV.zip",
+      "local_path": "data/raw/49_Industry_Portfolios_daily_CSV.zip",
+      "downloaded_at_utc": "2026-12-04T21:25:27.200748+00:00",
+      "sha256": "b9d36d571e968d71f7b03207e7fed6398554f953719b8c1bf3ee3ad8d00e7520",
+      "bytes": 4177116
+    },
+    "factors": {
+      "source_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+      "local_path": "data/raw/F-F_Research_Data_Factors_daily_CSV.zip",
+      "downloaded_at_utc": "2026-12-04T21:25:27.448656+00:00",
+      "sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+      "bytes": 178326
+    }
+  }
+}

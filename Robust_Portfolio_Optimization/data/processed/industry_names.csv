@@ -1,0 +1,50 @@
+industry_code,industry_name
+Agric,Agriculture
+Food,Food Products
+Soda,Candy and Soda
+Beer,Beer and Liquor
+Smoke,Tobacco Products
+Toys,Recreation
+Fun,Entertainment
+Books,Printing and Publishing
+Hshld,Consumer Goods
+Clths,Apparel
+Hlth,Healthcare
+MedEq,Medical Equipment
+Drugs,Pharmaceutical Products
+Chems,Chemicals
+Rubbr,Rubber and Plastic Products
+Txtls,Textiles
+BldMt,Construction Materials
+Cnstr,Construction
+Steel,Steel Works
+FabPr,Fabricated Products
+Mach,Machinery
+ElcEq,Electrical Equipment
+Autos,Automobiles and Trucks
+Aero,Aircraft
+Ships,Shipbuilding and Railroad Equipment
+Guns,Defense
+Gold,Precious Metals
+Mines,Non-Metallic and Industrial Metal Mining
+Coal,Coal
+Oil,Petroleum and Natural Gas
+Util,Utilities
+Telcm,Communication
+PerSv,Personal Services
+BusSv,Business Services
+Hardw,Computers
+Softw,Computer Software
+Chips,Electronic Equipment
+LabEq,Measuring and Control Equipment
+Paper,Business Supplies
+Boxes,Shipping Containers
+Trans,Transportation
+Whlsl,Wholesale
+Rtail,Retail
+Meals,"Restaurants, Hotels and Motels"
+Banks,Banking
+Insur,Insurance
+RlEst,Real Estate
+Fin,Trading
+Other,Other (residual industry group)

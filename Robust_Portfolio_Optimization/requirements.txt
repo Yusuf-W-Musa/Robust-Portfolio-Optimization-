@@ -1,0 +1,11 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+statsmodels==0.14.6
+threadpoolctl==3.6.0
+exchange_calendars==4.13.1
+nbformat==5.10.4
+ipykernel==7.2.0
+jupyterlab==4.5.3
+gurobipy==13.0.3
