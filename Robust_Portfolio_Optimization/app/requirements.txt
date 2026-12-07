@@ -9,3 +9,5 @@ nbformat==5.10.4
 ipykernel==7.2.0
 jupyterlab==4.5.3
 gurobipy==13.0.3
+plotly
+streamlit
